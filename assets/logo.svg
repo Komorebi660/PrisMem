@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 108" width="448" height="108" role="img" aria-label="PrisMem">
+  <defs>
+    <linearGradient id="prismLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E0F2FE" stop-opacity="0.94"/>
+      <stop offset="100%" stop-color="#BFDBFE" stop-opacity="0.74"/>
+    </linearGradient>
+    <linearGradient id="prismRight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#93C5FD" stop-opacity="0.74"/>
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0.54"/>
+    </linearGradient>
+    <linearGradient id="prismBottom" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.30"/>
+    </linearGradient>
+    <linearGradient id="prismStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#2A78D6"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="beamIn" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#64748B" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="innerGlow" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="prisGrad" gradientUnits="userSpaceOnUse" x1="0" y1="54" x2="110" y2="54">
+      <stop offset="0%" stop-color="#E11D48"/>
+      <stop offset="28%" stop-color="#EA580C"/>
+      <stop offset="54%" stop-color="#059669"/>
+      <stop offset="78%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="arcGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.45"/>
+      <stop offset="25%" stop-color="#F59E0B" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#10B981" stop-opacity="0.45"/>
+      <stop offset="75%" stop-color="#2A78D6" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="ray1" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#F43F5E"/>
+      <stop offset="100%" stop-color="#FB7185"/>
+    </linearGradient>
+    <linearGradient id="ray2" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#FBBF24"/>
+    </linearGradient>
+    <linearGradient id="ray3" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="ray4" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#2A78D6"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="ray5" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+    <clipPath id="prismClip">
+      <path d="M 74.3 18.4 L 111.7 89.6 Q 114 94 109 94 L 35 94 Q 30 94 32.3 89.6 L 69.7 18.4 Q 72 14 74.3 18.4 Z"/>
+    </clipPath>
+  </defs>
+
+  <g transform="translate(8, 0)">
+    <g fill="#475569">
+      <rect x="3" y="54.5" width="13" height="3.6" rx="1.8" opacity="0.42"/>
+      <rect x="0" y="61.2" width="17" height="3.6" rx="1.8" opacity="0.78"/>
+      <rect x="4" y="67.9" width="12" height="3.6" rx="1.8" opacity="0.42"/>
+    </g>
+    <line x1="20.5" y1="63.0" x2="48.5" y2="58.8" stroke="url(#beamIn)" stroke-width="3.6" stroke-linecap="round"/>
+    <g fill="none" stroke-width="2.8" stroke-linecap="round">
+      <line x1="90.5" y1="49.2" x2="140" y2="27.2" stroke="url(#ray1)"/>
+      <line x1="94.1" y1="56.0" x2="146.5" y2="43.8" stroke="url(#ray2)"/>
+      <line x1="97.6" y1="62.8" x2="149" y2="60.5" stroke="url(#ray3)"/>
+      <line x1="101.2" y1="69.6" x2="146.5" y2="77.2" stroke="url(#ray4)"/>
+      <line x1="104.8" y1="76.4" x2="140" y2="91.8" stroke="url(#ray5)"/>
+    </g>
+    <path d="M 140 27.2 C 151.8 47.5, 151.8 71.5, 140 91.8" fill="none" stroke="url(#arcGrad)" stroke-width="1.6" stroke-dasharray="2.5 2.5"/>
+    <g>
+      <circle cx="140" cy="27.2" r="4.8" fill="#F43F5E"/>
+      <circle cx="140" cy="27.2" r="1.9" fill="#FFFFFF"/>
+      <circle cx="146.5" cy="43.8" r="4.8" fill="#F59E0B"/>
+      <circle cx="146.5" cy="43.8" r="1.9" fill="#FFFFFF"/>
+      <circle cx="149" cy="60.5" r="5.1" fill="#10B981"/>
+      <circle cx="149" cy="60.5" r="2.0" fill="#FFFFFF"/>
+      <circle cx="146.5" cy="77.2" r="4.8" fill="#2A78D6"/>
+      <circle cx="146.5" cy="77.2" r="1.9" fill="#FFFFFF"/>
+      <circle cx="140" cy="91.8" r="4.8" fill="#7C3AED"/>
+      <circle cx="140" cy="91.8" r="1.9" fill="#FFFFFF"/>
+    </g>
+    <g clip-path="url(#prismClip)">
+      <polygon points="72,12 28,96 72,66" fill="url(#prismLeft)"/>
+      <polygon points="72,12 72,66 116,96" fill="url(#prismRight)"/>
+      <polygon points="28,96 116,96 72,66" fill="url(#prismBottom)"/>
+      <polygon points="48.5,58.8 90.5,49.2 104.8,76.4" fill="url(#innerGlow)"/>
+      <line x1="72" y1="14" x2="72" y2="66" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="1.2"/>
+      <line x1="30" y1="94" x2="72" y2="66" stroke="#FFFFFF" stroke-opacity="0.38" stroke-width="1.1"/>
+      <line x1="114" y1="94" x2="72" y2="66" stroke="#2A78D6" stroke-opacity="0.22" stroke-width="1.1"/>
+      <g stroke="#1D4ED8" stroke-opacity="0.55" stroke-width="1.4" stroke-linecap="round">
+        <line x1="72" y1="50" x2="60.5" y2="73"/>
+        <line x1="72" y1="50" x2="83.5" y2="73"/>
+        <line x1="60.5" y1="73" x2="83.5" y2="73"/>
+      </g>
+      <g fill="#FFFFFF" stroke="#2563EB" stroke-width="1.6">
+        <circle cx="72" cy="50" r="3.4"/>
+        <circle cx="60.5" cy="73" r="3.1"/>
+        <circle cx="83.5" cy="73" r="3.1"/>
+      </g>
+    </g>
+    <path d="M 74.3 18.4 L 111.7 89.6 Q 114 94 109 94 L 35 94 Q 30 94 32.3 89.6 L 69.7 18.4 Q 72 14 74.3 18.4 Z"
+          fill="none" stroke="url(#prismStroke)" stroke-width="2.4" stroke-linejoin="round"/>
+    <circle cx="48.5" cy="58.8" r="2.5" fill="#FFFFFF" stroke="#2A78D6" stroke-width="1.4"/>
+  </g>
+
+  <g transform="translate(178, 0)">
+    <text x="0" y="77"
+          font-family="'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+          font-size="62" font-weight="800" letter-spacing="-1.8">
+      <tspan fill="url(#prisGrad)">Pris</tspan><tspan fill="#0F172A">Mem</tspan>
+    </text>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+# Benchmark loaders and runner
+datasets==5.0.1
+tqdm==4.70.0
+
+# LLM and embedding clients
+openai==2.52.0
+requests==2.34.2
+
+# PrisMem retrieval, evidence annotation and history segmentation
+numpy==2.4.6
+nltk==3.10.1
+semantic-text-splitter==0.32.0
+huggingface_hub>=0.24
+tokenizers==0.22.2

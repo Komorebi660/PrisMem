@@ -1,0 +1,1464 @@
+{
+  "labels": [
+    {
+      "id": "beam/100K/chat1/abstention/0000",
+      "primary": "abstention",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat1/abstention/0001",
+      "primary": "abstention",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat1/contradiction_resolution/0000",
+      "primary": "conflict_resolution",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat1/contradiction_resolution/0001",
+      "primary": "conflict_resolution",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat1/event_ordering/0000",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat1/event_ordering/0001",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat1/information_extraction/0000",
+      "primary": "factual_retrieval",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat1/information_extraction/0001",
+      "primary": "multi_session_synthesis",
+      "secondary": [
+        "temporal_reasoning"
+      ]
+    },
+    {
+      "id": "beam/100K/chat1/instruction_following/0000",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat1/instruction_following/0001",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat1/knowledge_update/0000",
+      "primary": "factual_retrieval",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat1/knowledge_update/0001",
+      "primary": "state_updating",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat1/multi_session_reasoning/0000",
+      "primary": "multi_session_synthesis",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat1/multi_session_reasoning/0001",
+      "primary": "multi_session_synthesis",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat1/preference_following/0000",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat1/preference_following/0001",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat1/summarization/0000",
+      "primary": "multi_session_synthesis",
+      "secondary": [
+        "temporal_reasoning"
+      ]
+    },
+    {
+      "id": "beam/100K/chat1/summarization/0001",
+      "primary": "multi_session_synthesis",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat1/temporal_reasoning/0000",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat1/temporal_reasoning/0001",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat2/abstention/0000",
+      "primary": "abstention",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat2/abstention/0001",
+      "primary": "abstention",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat2/contradiction_resolution/0000",
+      "primary": "conflict_resolution",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat2/contradiction_resolution/0001",
+      "primary": "conflict_resolution",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat2/event_ordering/0000",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat2/event_ordering/0001",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat2/information_extraction/0000",
+      "primary": "factual_retrieval",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat2/information_extraction/0001",
+      "primary": "factual_retrieval",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat2/instruction_following/0000",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat2/instruction_following/0001",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat2/knowledge_update/0000",
+      "primary": "state_updating",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat2/knowledge_update/0001",
+      "primary": "state_updating",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat2/multi_session_reasoning/0000",
+      "primary": "multi_session_synthesis",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat2/multi_session_reasoning/0001",
+      "primary": "multi_session_synthesis",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat2/preference_following/0000",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat2/preference_following/0001",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat2/summarization/0000",
+      "primary": "multi_session_synthesis",
+      "secondary": [
+        "temporal_reasoning"
+      ]
+    },
+    {
+      "id": "beam/100K/chat2/summarization/0001",
+      "primary": "multi_session_synthesis",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat2/temporal_reasoning/0000",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat2/temporal_reasoning/0001",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat3/abstention/0000",
+      "primary": "abstention",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat3/abstention/0001",
+      "primary": "abstention",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat3/contradiction_resolution/0000",
+      "primary": "conflict_resolution",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat3/contradiction_resolution/0001",
+      "primary": "conflict_resolution",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat3/event_ordering/0000",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat3/event_ordering/0001",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat3/information_extraction/0000",
+      "primary": "factual_retrieval",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat3/information_extraction/0001",
+      "primary": "factual_retrieval",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat3/instruction_following/0000",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat3/instruction_following/0001",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat3/knowledge_update/0000",
+      "primary": "state_updating",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat3/knowledge_update/0001",
+      "primary": "state_updating",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat3/multi_session_reasoning/0000",
+      "primary": "state_updating",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat3/multi_session_reasoning/0001",
+      "primary": "multi_session_synthesis",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat3/preference_following/0000",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat3/preference_following/0001",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat3/summarization/0000",
+      "primary": "multi_session_synthesis",
+      "secondary": [
+        "temporal_reasoning"
+      ]
+    },
+    {
+      "id": "beam/100K/chat3/summarization/0001",
+      "primary": "multi_session_synthesis",
+      "secondary": [
+        "temporal_reasoning"
+      ]
+    },
+    {
+      "id": "beam/100K/chat3/temporal_reasoning/0000",
+      "primary": "temporal_reasoning",
+      "secondary": [
+        "state_updating"
+      ]
+    },
+    {
+      "id": "beam/100K/chat3/temporal_reasoning/0001",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat4/abstention/0000",
+      "primary": "abstention",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat4/abstention/0001",
+      "primary": "abstention",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat4/contradiction_resolution/0000",
+      "primary": "conflict_resolution",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat4/contradiction_resolution/0001",
+      "primary": "conflict_resolution",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat4/event_ordering/0000",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat4/event_ordering/0001",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat4/information_extraction/0000",
+      "primary": "factual_retrieval",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat4/information_extraction/0001",
+      "primary": "factual_retrieval",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat4/instruction_following/0000",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat4/instruction_following/0001",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat4/knowledge_update/0000",
+      "primary": "state_updating",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat4/knowledge_update/0001",
+      "primary": "state_updating",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat4/multi_session_reasoning/0000",
+      "primary": "multi_session_synthesis",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat4/multi_session_reasoning/0001",
+      "primary": "multi_session_synthesis",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat4/preference_following/0000",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat4/preference_following/0001",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat4/summarization/0000",
+      "primary": "multi_session_synthesis",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat4/summarization/0001",
+      "primary": "multi_session_synthesis",
+      "secondary": [
+        "temporal_reasoning"
+      ]
+    },
+    {
+      "id": "beam/100K/chat4/temporal_reasoning/0000",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat4/temporal_reasoning/0001",
+      "primary": "multi_session_synthesis",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat5/abstention/0000",
+      "primary": "abstention",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat5/abstention/0001",
+      "primary": "abstention",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat5/contradiction_resolution/0000",
+      "primary": "conflict_resolution",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat5/contradiction_resolution/0001",
+      "primary": "conflict_resolution",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat5/event_ordering/0000",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat5/event_ordering/0001",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat5/information_extraction/0000",
+      "primary": "factual_retrieval",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat5/information_extraction/0001",
+      "primary": "factual_retrieval",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat5/instruction_following/0000",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat5/instruction_following/0001",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat5/knowledge_update/0000",
+      "primary": "state_updating",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat5/knowledge_update/0001",
+      "primary": "state_updating",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat5/multi_session_reasoning/0000",
+      "primary": "multi_session_synthesis",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat5/multi_session_reasoning/0001",
+      "primary": "multi_session_synthesis",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat5/preference_following/0000",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat5/preference_following/0001",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat5/summarization/0000",
+      "primary": "multi_session_synthesis",
+      "secondary": [
+        "temporal_reasoning"
+      ]
+    },
+    {
+      "id": "beam/100K/chat5/summarization/0001",
+      "primary": "multi_session_synthesis",
+      "secondary": [
+        "temporal_reasoning"
+      ]
+    },
+    {
+      "id": "beam/100K/chat5/temporal_reasoning/0000",
+      "primary": "factual_retrieval",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat5/temporal_reasoning/0001",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat6/abstention/0000",
+      "primary": "abstention",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat6/abstention/0001",
+      "primary": "abstention",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat6/contradiction_resolution/0000",
+      "primary": "conflict_resolution",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat6/contradiction_resolution/0001",
+      "primary": "conflict_resolution",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat6/event_ordering/0000",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat6/event_ordering/0001",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat6/information_extraction/0000",
+      "primary": "factual_retrieval",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat6/information_extraction/0001",
+      "primary": "factual_retrieval",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat6/instruction_following/0000",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat6/instruction_following/0001",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat6/knowledge_update/0000",
+      "primary": "state_updating",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat6/knowledge_update/0001",
+      "primary": "state_updating",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat6/multi_session_reasoning/0000",
+      "primary": "multi_session_synthesis",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat6/multi_session_reasoning/0001",
+      "primary": "multi_session_synthesis",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat6/preference_following/0000",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat6/preference_following/0001",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat6/summarization/0000",
+      "primary": "multi_session_synthesis",
+      "secondary": [
+        "temporal_reasoning"
+      ]
+    },
+    {
+      "id": "beam/100K/chat6/summarization/0001",
+      "primary": "multi_session_synthesis",
+      "secondary": [
+        "temporal_reasoning"
+      ]
+    },
+    {
+      "id": "beam/100K/chat6/temporal_reasoning/0000",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat6/temporal_reasoning/0001",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat7/abstention/0000",
+      "primary": "abstention",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat7/abstention/0001",
+      "primary": "abstention",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat7/contradiction_resolution/0000",
+      "primary": "conflict_resolution",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat7/contradiction_resolution/0001",
+      "primary": "conflict_resolution",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat7/event_ordering/0000",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat7/event_ordering/0001",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat7/information_extraction/0000",
+      "primary": "factual_retrieval",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat7/information_extraction/0001",
+      "primary": "factual_retrieval",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat7/instruction_following/0000",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat7/instruction_following/0001",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat7/knowledge_update/0000",
+      "primary": "state_updating",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat7/knowledge_update/0001",
+      "primary": "state_updating",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat7/multi_session_reasoning/0000",
+      "primary": "multi_session_synthesis",
+      "secondary": [
+        "temporal_reasoning"
+      ]
+    },
+    {
+      "id": "beam/100K/chat7/multi_session_reasoning/0001",
+      "primary": "multi_session_synthesis",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat7/preference_following/0000",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat7/preference_following/0001",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat7/summarization/0000",
+      "primary": "multi_session_synthesis",
+      "secondary": [
+        "temporal_reasoning"
+      ]
+    },
+    {
+      "id": "beam/100K/chat7/summarization/0001",
+      "primary": "multi_session_synthesis",
+      "secondary": [
+        "temporal_reasoning"
+      ]
+    },
+    {
+      "id": "beam/100K/chat7/temporal_reasoning/0000",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat7/temporal_reasoning/0001",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat8/abstention/0000",
+      "primary": "abstention",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat8/abstention/0001",
+      "primary": "abstention",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat8/contradiction_resolution/0000",
+      "primary": "conflict_resolution",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat8/contradiction_resolution/0001",
+      "primary": "conflict_resolution",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat8/event_ordering/0000",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat8/event_ordering/0001",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat8/information_extraction/0000",
+      "primary": "factual_retrieval",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat8/information_extraction/0001",
+      "primary": "factual_retrieval",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat8/instruction_following/0000",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat8/instruction_following/0001",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat8/knowledge_update/0000",
+      "primary": "state_updating",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat8/knowledge_update/0001",
+      "primary": "factual_retrieval",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat8/multi_session_reasoning/0000",
+      "primary": "multi_session_synthesis",
+      "secondary": [
+        "temporal_reasoning"
+      ]
+    },
+    {
+      "id": "beam/100K/chat8/multi_session_reasoning/0001",
+      "primary": "multi_session_synthesis",
+      "secondary": [
+        "temporal_reasoning"
+      ]
+    },
+    {
+      "id": "beam/100K/chat8/preference_following/0000",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat8/preference_following/0001",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat8/summarization/0000",
+      "primary": "multi_session_synthesis",
+      "secondary": [
+        "temporal_reasoning"
+      ]
+    },
+    {
+      "id": "beam/100K/chat8/summarization/0001",
+      "primary": "multi_session_synthesis",
+      "secondary": [
+        "temporal_reasoning"
+      ]
+    },
+    {
+      "id": "beam/100K/chat8/temporal_reasoning/0000",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat8/temporal_reasoning/0001",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat9/abstention/0000",
+      "primary": "abstention",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat9/abstention/0001",
+      "primary": "abstention",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat9/contradiction_resolution/0000",
+      "primary": "conflict_resolution",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat9/contradiction_resolution/0001",
+      "primary": "conflict_resolution",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat9/event_ordering/0000",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat9/event_ordering/0001",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat9/information_extraction/0000",
+      "primary": "factual_retrieval",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat9/information_extraction/0001",
+      "primary": "factual_retrieval",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat9/instruction_following/0000",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat9/instruction_following/0001",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat9/knowledge_update/0000",
+      "primary": "state_updating",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat9/knowledge_update/0001",
+      "primary": "factual_retrieval",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat9/multi_session_reasoning/0000",
+      "primary": "factual_retrieval",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat9/multi_session_reasoning/0001",
+      "primary": "multi_session_synthesis",
+      "secondary": [
+        "temporal_reasoning"
+      ]
+    },
+    {
+      "id": "beam/100K/chat9/preference_following/0000",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat9/preference_following/0001",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat9/summarization/0000",
+      "primary": "multi_session_synthesis",
+      "secondary": [
+        "temporal_reasoning"
+      ]
+    },
+    {
+      "id": "beam/100K/chat9/summarization/0001",
+      "primary": "multi_session_synthesis",
+      "secondary": [
+        "temporal_reasoning"
+      ]
+    },
+    {
+      "id": "beam/100K/chat9/temporal_reasoning/0000",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat9/temporal_reasoning/0001",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat10/abstention/0000",
+      "primary": "abstention",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat10/abstention/0001",
+      "primary": "abstention",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat10/contradiction_resolution/0000",
+      "primary": "conflict_resolution",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat10/contradiction_resolution/0001",
+      "primary": "conflict_resolution",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat10/event_ordering/0000",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat10/event_ordering/0001",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat10/information_extraction/0000",
+      "primary": "factual_retrieval",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat10/information_extraction/0001",
+      "primary": "factual_retrieval",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat10/instruction_following/0000",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat10/instruction_following/0001",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat10/knowledge_update/0000",
+      "primary": "state_updating",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat10/knowledge_update/0001",
+      "primary": "state_updating",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat10/multi_session_reasoning/0000",
+      "primary": "multi_session_synthesis",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat10/multi_session_reasoning/0001",
+      "primary": "multi_session_synthesis",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat10/preference_following/0000",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat10/preference_following/0001",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat10/summarization/0000",
+      "primary": "multi_session_synthesis",
+      "secondary": [
+        "temporal_reasoning"
+      ]
+    },
+    {
+      "id": "beam/100K/chat10/summarization/0001",
+      "primary": "multi_session_synthesis",
+      "secondary": [
+        "temporal_reasoning"
+      ]
+    },
+    {
+      "id": "beam/100K/chat10/temporal_reasoning/0000",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat10/temporal_reasoning/0001",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat11/abstention/0000",
+      "primary": "abstention",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat11/abstention/0001",
+      "primary": "abstention",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat11/contradiction_resolution/0000",
+      "primary": "conflict_resolution",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat11/contradiction_resolution/0001",
+      "primary": "conflict_resolution",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat11/event_ordering/0000",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat11/event_ordering/0001",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat11/information_extraction/0000",
+      "primary": "factual_retrieval",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat11/information_extraction/0001",
+      "primary": "factual_retrieval",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat11/instruction_following/0000",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat11/instruction_following/0001",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat11/knowledge_update/0000",
+      "primary": "state_updating",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat11/knowledge_update/0001",
+      "primary": "state_updating",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat11/multi_session_reasoning/0000",
+      "primary": "multi_session_synthesis",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat11/multi_session_reasoning/0001",
+      "primary": "multi_session_synthesis",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat11/preference_following/0000",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat11/preference_following/0001",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat11/summarization/0000",
+      "primary": "multi_session_synthesis",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat11/summarization/0001",
+      "primary": "multi_session_synthesis",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat11/temporal_reasoning/0000",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat11/temporal_reasoning/0001",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat12/abstention/0000",
+      "primary": "abstention",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat12/abstention/0001",
+      "primary": "abstention",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat12/contradiction_resolution/0000",
+      "primary": "conflict_resolution",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat12/contradiction_resolution/0001",
+      "primary": "conflict_resolution",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat12/event_ordering/0000",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat12/event_ordering/0001",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat12/information_extraction/0000",
+      "primary": "factual_retrieval",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat12/information_extraction/0001",
+      "primary": "factual_retrieval",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat12/instruction_following/0000",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat12/instruction_following/0001",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat12/knowledge_update/0000",
+      "primary": "factual_retrieval",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat12/knowledge_update/0001",
+      "primary": "factual_retrieval",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat12/multi_session_reasoning/0000",
+      "primary": "multi_session_synthesis",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat12/multi_session_reasoning/0001",
+      "primary": "multi_session_synthesis",
+      "secondary": [
+        "temporal_reasoning"
+      ]
+    },
+    {
+      "id": "beam/100K/chat12/preference_following/0000",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat12/preference_following/0001",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat12/summarization/0000",
+      "primary": "multi_session_synthesis",
+      "secondary": [
+        "temporal_reasoning"
+      ]
+    },
+    {
+      "id": "beam/100K/chat12/summarization/0001",
+      "primary": "multi_session_synthesis",
+      "secondary": [
+        "temporal_reasoning"
+      ]
+    },
+    {
+      "id": "beam/100K/chat12/temporal_reasoning/0000",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat12/temporal_reasoning/0001",
+      "primary": "factual_retrieval",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat13/abstention/0000",
+      "primary": "abstention",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat13/abstention/0001",
+      "primary": "abstention",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat13/contradiction_resolution/0000",
+      "primary": "conflict_resolution",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat13/contradiction_resolution/0001",
+      "primary": "conflict_resolution",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat13/event_ordering/0000",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat13/event_ordering/0001",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat13/information_extraction/0000",
+      "primary": "factual_retrieval",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat13/information_extraction/0001",
+      "primary": "factual_retrieval",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat13/instruction_following/0000",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat13/instruction_following/0001",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat13/knowledge_update/0000",
+      "primary": "state_updating",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat13/knowledge_update/0001",
+      "primary": "state_updating",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat13/multi_session_reasoning/0000",
+      "primary": "multi_session_synthesis",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat13/multi_session_reasoning/0001",
+      "primary": "multi_session_synthesis",
+      "secondary": [
+        "preference_extraction"
+      ]
+    },
+    {
+      "id": "beam/100K/chat13/preference_following/0000",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat13/preference_following/0001",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat13/summarization/0000",
+      "primary": "multi_session_synthesis",
+      "secondary": [
+        "temporal_reasoning"
+      ]
+    },
+    {
+      "id": "beam/100K/chat13/summarization/0001",
+      "primary": "multi_session_synthesis",
+      "secondary": [
+        "temporal_reasoning"
+      ]
+    },
+    {
+      "id": "beam/100K/chat13/temporal_reasoning/0000",
+      "primary": "factual_retrieval",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat13/temporal_reasoning/0001",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat14/abstention/0000",
+      "primary": "abstention",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat14/abstention/0001",
+      "primary": "abstention",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat14/contradiction_resolution/0000",
+      "primary": "conflict_resolution",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat14/contradiction_resolution/0001",
+      "primary": "conflict_resolution",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat14/event_ordering/0000",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat14/event_ordering/0001",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat14/information_extraction/0000",
+      "primary": "factual_retrieval",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat14/information_extraction/0001",
+      "primary": "factual_retrieval",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat14/instruction_following/0000",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat14/instruction_following/0001",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat14/knowledge_update/0000",
+      "primary": "state_updating",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat14/knowledge_update/0001",
+      "primary": "factual_retrieval",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat14/multi_session_reasoning/0000",
+      "primary": "multi_session_synthesis",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat14/multi_session_reasoning/0001",
+      "primary": "multi_session_synthesis",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat14/preference_following/0000",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat14/preference_following/0001",
+      "primary": "preference_extraction",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat14/summarization/0000",
+      "primary": "multi_session_synthesis",
+      "secondary": [
+        "temporal_reasoning"
+      ]
+    },
+    {
+      "id": "beam/100K/chat14/summarization/0001",
+      "primary": "multi_session_synthesis",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat14/temporal_reasoning/0000",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    },
+    {
+      "id": "beam/100K/chat14/temporal_reasoning/0001",
+      "primary": "temporal_reasoning",
+      "secondary": []
+    }
+  ]
+}
