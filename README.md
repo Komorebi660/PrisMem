@@ -21,6 +21,14 @@
   <p><em>PrisMem Overview</em></p>
 </div>
 
+Main experimental results are:
+
+<div align="center">
+  <img src="assets/results.png" width="900"/>
+  <p><em>Score vs. Token Usage of Final Evolved Memory Programs and Static Baselines</em></p>
+</div>
+
+
 
 ## 🛠️ Installation
 
@@ -40,13 +48,13 @@ We also provide scripts to serve open-source models (e.g., [Qwen3.8-27B](https:/
 pip install 'vllm==0.26.0' 'transformers==5.8.1'
 ```
 
-The model weights can then be downloaded with:
+The model weights can be downloaded with:
 
 ```bash
 bash model/download_models.sh all
 ```
 
-You can then launch the endpoints as follows (we recommend running each inside a separate `tmux` session to keep them active in the background):
+You can then launch the endpoints as follows, and we recommend running each in a separate `tmux` session to keep them active in the background:
 
 ```bash
 # Start the LLM
@@ -69,7 +77,7 @@ export EMB_MODEL_NAME=Qwen/Qwen3-Embedding-8B
 > [!NOTE]
 > Due to the stochastic nature of LLM decoding, evolution and evaluation results may vary slightly from those reported in the paper.
 
-You can launch the experiments by the following commands:
+You can run the experiments by the following commands:
 
 ```bash
 # Evolve a memory program on BEAM-100K
